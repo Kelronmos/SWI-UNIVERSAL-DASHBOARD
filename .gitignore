@@ -1,0 +1,31 @@
+﻿# Gradle and Android build outputs
+.gradle/
+**/build/
+local.properties
+
+# Android packages
+*.apk
+*.aab
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+
+# Local secrets and environment files
+.env
+.env.*
+!.env.example
+*.keystore
+*.jks
+secrets/
+credentials/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
+*.log

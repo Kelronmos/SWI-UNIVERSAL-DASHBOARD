@@ -1,0 +1,35 @@
+{
+  "project": "SWI Universal Dashboard",
+  "version": "0.1.0",
+  "build_type": "debug",
+  "status": "SOURCE_PREPARED_NOT_BUILT",
+  "device_boot_diagnosis": {
+    "target_ms": 4700,
+    "hard_limit_ms": 9400,
+    "automatic_dashboard_launch": false,
+    "external_app_launch": false,
+    "notification_summary": true
+  },
+  "qr_pairing": {
+    "single_use": true,
+    "expiry_seconds": 300,
+    "exit_invalidates": true,
+    "atomic_authority_required": true,
+    "implementation_status": "NOT_IMPLEMENTED"
+  },
+  "spine": {
+    "observation_is_authority": false,
+    "firefly_can_authorize": false,
+    "joe_required_for_sensitive_authority": true,
+    "kernel_enforces_workflow": true,
+    "unknown_equals_pass": false
+  },
+  "integrations": {
+    "sentinel": "NOT_CONNECTED",
+    "joe": "NOT_CONNECTED",
+    "firefly": "NOT_CONNECTED",
+    "alita": "NOT_CONNECTED",
+    "cek": "NOT_CONNECTED"
+  },
+  "production_authorized": false
+}
