@@ -1,4 +1,4 @@
-﻿# SWI Universal Dashboard
+# SWI Universal Dashboard
 
 **Structured Workflow Intelligence (SWI) - Android Dashboard**
 
